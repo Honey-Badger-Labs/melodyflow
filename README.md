@@ -269,3 +269,7 @@ browser/device support. Screenshots are in `docs/screenshots/learn-*.png`.
 ## Install as an app
 
 Open https://honey-badger-labs.github.io/melodyflow/ in Chrome on Android and tap **Install MelodyFlow** on the Me tab (or use the browser menu → Install app). On iPhone, open it in Safari and use Share → Add to Home Screen. If Chrome only offers a plain shortcut, uninstall any old MelodyFlow copy first, then install again.
+
+## Licence
+
+The code is free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE); commercial use needs a licence from the copyright holder (open an issue to ask). Everything else (text, data, documentation, images and the name) is all rights reserved. [LICENSE-CONTENT.md](LICENSE-CONTENT.md) says exactly which files are which.
